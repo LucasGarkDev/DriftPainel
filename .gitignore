@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.sqlite3
+storage/
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
+backend/.coverage
+frontend/.vite/

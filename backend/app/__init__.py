@@ -1,0 +1,1 @@
+"""DriftPainel backend application."""
